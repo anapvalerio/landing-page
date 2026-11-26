@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-book Gratuito: 7 Erros na Gestão Financeira | Contábil Real</title>
+  <meta name="description" content="Baixe gratuitamente o e-book 7 Erros na Gestão Financeira que Fazem Pequenas Empresas Perderem Dinheiro da Contábil Real.">
+  
+  <!-- Fontes do Google Fonts: Poppins (títulos e destaques) e Montserrat (textos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Estilo da página -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- CABEÇALHO -->
+  <header>
+    <div class="container header-flex">
+      <!-- Caso tenha logo.png na pasta, descomente a linha abaixo e remova a div .logo-texto -->
+      <!-- <img src="logo.png" alt="Contábil Real" height="44"> -->
+      <div class="logo-texto">
+        <span class="logo-marca">CONTÁBIL <strong>REAL</strong></span>
+        <span class="logo-slogan">Seu crescimento em boas mãos.</span>
+      </div>
+      <span class="badge-header">Especialista em MEI e Pequenas Empresas</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- SEÇÃO PRINCIPAL (HERO + FORMULÁRIO DE CAPTURA) -->
+    <section class="hero-section">
+      <div class="container hero">
+        
+        <!-- Coluna da Esquerda: Apresentação do E-book -->
+        <div class="hero-conteudo">
+          <span class="selo">E-BOOK GRATUITO • GUIA PRÁTICO</span>
+          <h1>7 Erros na Gestão Financeira que Fazem Pequenas Empresas Perderem Dinheiro</h1>
+          <p class="subtitulo-hero">
+            Descubra como evitar prejuízos, organizar suas finanças com simplicidade e fazer seu negócio crescer com mais segurança e tranquilidade.
+          </p>
+
+          <ul class="lista">
+            <li>Como separar o dinheiro pessoal do caixa da empresa sem dor de cabeça</li>
+            <li>Precificação correta e controle de fluxo de caixa na prática</li>
+            <li>Checklist final exclusivo para diagnosticar a saúde do seu negócio hoje</li>
+          </ul>
+
+          <!-- Selo promocional de boas-vindas -->
+          <div class="cupom-box">
+            <span class="cupom-tag">🎁 PRESENTE DE BOAS-VINDAS</span>
+            <p>Ganhe <strong>10% DE DESCONTO</strong> no primeiro honorário contábil utilizando o cupom: <span class="codigo-cupom">CONTABIL10</span></p>
+          </div>
+        </div>
+
+        <!-- Coluna da Direita: Card do Formulário -->
+        <div class="card" id="card">
+          <form id="form-lead" novalidate>
+            <h2>Baixe agora, é 100% grátis</h2>
+            <p class="sub">Informe seu nome e pelo menos um contato (e-mail ou WhatsApp) para liberar o PDF.</p>
+
+            <label for="nome">Seu nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Ex.: Ana Paula" autocomplete="name">
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seuemail@empresa.com.br" autocomplete="email">
+
+            <label for="whatsapp">WhatsApp</label>
+            <input type="tel" id="whatsapp" name="whatsapp" placeholder="(15) 99999-9999" autocomplete="tel" maxlength="15">
+
+            <!-- Campo Honeypot (invisível para humanos, detecta robôs) -->
+            <div class="hp" aria-hidden="true">
+              <label for="site">Não preencha este campo</label>
+              <input type="text" id="site" name="site" tabindex="-1" autocomplete="off">
+            </div>
+
+            <!-- Captcha matemático simples -->
+            <label for="captcha">Verificação de segurança</label>
+            <div class="captcha">
+              <span id="pergunta"></span>
+              <input type="number" id="captcha" placeholder="Resultado" required>
+            </div>
+
+            <!-- Consentimento LGPD -->
+            <div class="lgpd">
+              <input type="checkbox" id="aceite">
+              <label for="aceite">
+                Aceito receber conteúdos da <strong>Contábil Real</strong> e concordo com a <a href="#privacidade">política de privacidade</a>.
+              </label>
+            </div>
+
+            <!-- Área de mensagens de erro -->
+            <div class="erro" id="erro" role="alert"></div>
+
+            <button type="submit" id="btn">Quero baixar meu e-book</button>
+          </form>
+
+          <!-- Tela de Sucesso (exibida após envio válido) -->
+          <div class="sucesso" id="sucesso">
+            <div class="icone">🎉</div>
+            <h2>Material liberado!</h2>
+            <p>Obrigado por confiar na <strong>Contábil Real</strong>. Clique abaixo para baixar seu e-book gratuito:</p>
+            <a class="btn" href="ebook.pdf" download="7-Erros-Gestao-Financeira-Contabil-Real.pdf">Baixar e-book (PDF)</a>
+            <div class="sucesso-cupom">
+              Não se esqueça: use o cupom <strong>CONTABIL10</strong> e garanta <strong>10% OFF</strong> no seu primeiro honorário!
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SEÇÃO: O
