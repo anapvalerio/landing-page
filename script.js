@@ -1,6 +1,6 @@
 // Cole abaixo a URL /exec gerada na implantação do Google Apps Script.
 // Enquanto estiver vazia (""), a página funciona em modo de teste local.
-const URL_APPS_SCRIPT = "";
+const URL_APPS_SCRIPT = "https://script.google.com/macros/s/AKfycbz8yasDBwd9FVhGGvyjiky8QsJbhYWiPfRPEPex89E3ZwAW53wCGiJyAbPPydmul15l/exec";
 
 // Referências aos elementos do DOM
 const form = document.getElementById("form-lead");
